@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard designed to track and analyze 25,000+ e-commerce user sessions, monitoring critical product metrics including DAU, MAU, AOV, Conversion Rate, Stickiness Ratio, and Churn Rate.
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](Dashboard%20png.png)
 
 ## Project Overview & Core Metrics
 
